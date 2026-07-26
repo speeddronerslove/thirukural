@@ -1,0 +1,17 @@
+{
+  "functions": {
+    "targets": [
+      "thirukural_function",
+      "kuralimport",
+      "query-kural"
+    ],
+    "ignore": [],
+    "source": "functions"
+  },
+  "slate": [
+    {
+      "name": "thirukural",
+      "source": "C:\\Users\\hp\\thirukural\\thirukural"
+    }
+  ]
+}

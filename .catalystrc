@@ -1,0 +1,30 @@
+{
+  "defaults": {
+    "project": 1,
+    "env": 1
+  },
+  "actives": {
+    "project": 1,
+    "env": 1
+  },
+  "projects": [
+    {
+      "idx": 1,
+      "id": "55398000000058008",
+      "name": "Thirukural",
+      "domain": {
+        "id": "50044324336",
+        "name": "thirukural-60077891907.development"
+      },
+      "timezone": "Asia/Kolkata",
+      "env": [
+        {
+          "idx": 1,
+          "id": "60077891907",
+          "name": "Development",
+          "type": 3
+        }
+      ]
+    }
+  ]
+}
